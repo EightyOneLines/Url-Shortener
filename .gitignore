@@ -1,4 +1,13 @@
 urls.db
 *.json
 !go.mod
+<<<<<<< HEAD
+.env
+=======
+.env
+>>>>>>> e28f5bb (URL shortener: Go REST API with JWT auth)
+
+geminapikey.txt
+*.exe
+*.db
 .env
