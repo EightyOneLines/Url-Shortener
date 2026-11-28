@@ -1,0 +1,6 @@
+urls.db
+*.json
+!go.mod
+*.exe
+.env
+.git

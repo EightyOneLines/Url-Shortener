@@ -1,0 +1,18 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      REDIS_ADDR: redis:6379
+      JWT_SECRET: change-me-in-real-use
+    volumes:
+      - appdata:/data
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7
+
+volumes:
+  appdata:
